@@ -15,11 +15,13 @@ I love designing systems and studying engineering concepts in depth.
 
 ## What I Do
 
-### 🏗️ Infrastructure Engineering
+### 🏗️ Infrastructure Engineering Leadership
 
 I operate at the intersection of **databases**, **distributed systems**, and **developer tooling** — focused on making infrastructure reliable, cost-efficient, and easy to operate at scale across a 70+ service monorepo.
 
 - **Large-Scale Migrations and Building platform support around Inhouse Hosted Databases** — Orchestrating zero-downtime MongoDB migrations across Zepto services from Atlas to self-hosted infrastructure
+- **Leading Caching layer across Zepto** - for standardisation, cost reduction and uptime.
+- **Leading SDLC productivity improvement initiatives** - like Skills Studio for enabling org wide rollout of skills, automated code review, testing etc.
 - **Cost Optimization** — Driving infrastructure cost reduction through storage lifecycle strategies, database consolidation, and compute right-sizing
 
 ### 🚀 Product Engineering Leadership
