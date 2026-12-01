@@ -1,6 +1,6 @@
 # Hey, I'm Karan 👋
 
-**Staff Software Engineer · Infrastructure & Product Engineering**
+**Principal Engineer · Infrastructure & Product Engineering**
 
 I build and scale systems that process millions of orders daily at [Zepto](https://www.zeptonow.com/) — one of India's fastest-growing quick-commerce companies. I lead infrastructure platform development while also driving engineering across 4 product verticals spanning finance, procurement, seller experience, and catalog management.
 
